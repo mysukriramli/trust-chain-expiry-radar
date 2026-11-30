@@ -3,10 +3,10 @@
   "subject_cn": "legacy-device.internal",
   "profile": "chromium-current",
   "status": "NO_TRUSTED_PATH",
-  "earliest_failure": "2026-11-29T13:17:23.119469+00:00",
+  "earliest_failure": "2026-11-30T15:18:27.914603+00:00",
   "days_until_failure": 0,
   "cause": "missing_trust_anchor",
   "alternative_paths": 0,
   "witness_path": [],
-  "proof_hash": "f693db8778f0886ef838b36e956223e1cd4ef506bf11440f0e59b6f590f1de29"
+  "proof_hash": "cf5d807dbe52dc0f68357a27cce7c99d65fa8f25b354d09a1d922ff084376895"
 }
