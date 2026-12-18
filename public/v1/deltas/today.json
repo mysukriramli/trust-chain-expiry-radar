@@ -1,66 +1,66 @@
 {
-  "date": "2026-12-17",
-  "updated_at_utc": "2026-12-17T10:55:46.240578+00:00",
+  "date": "2026-12-18",
+  "updated_at_utc": "2026-12-18T10:29:49.614850+00:00",
   "transitions": [
     {
-      "commit_id": 349,
-      "timestamp_utc": "2026-12-17T10:55:46.240578+00:00",
+      "commit_id": 355,
+      "timestamp_utc": "2026-12-18T10:29:49.614850+00:00",
       "operation": "PATH_TRANSITION",
       "leaf_spki": "5f9a65f3f0e081395f1a9b23b497cb003a89094038480373e3a9856f7ef0cf43",
       "profile": "android-legacy",
       "status": "NO_TRUSTED_PATH",
       "days_until_failure": 0,
-      "proof_hash": "22cea906a5ba1b5c48dcce9fd005e0e764974c3c37f8d8f331476765eccc2584"
+      "proof_hash": "8daa9003c72fb861013a6ac0abcefea268b4985f9e9614bb9f66ef30ad485076"
     },
     {
-      "commit_id": 350,
-      "timestamp_utc": "2026-12-17T10:55:46.240578+00:00",
+      "commit_id": 356,
+      "timestamp_utc": "2026-12-18T10:29:49.614850+00:00",
       "operation": "PATH_TRANSITION",
       "leaf_spki": "5f9a65f3f0e081395f1a9b23b497cb003a89094038480373e3a9856f7ef0cf43",
       "profile": "chromium-current",
       "status": "NO_TRUSTED_PATH",
       "days_until_failure": 0,
-      "proof_hash": "bdabe73baa385a6bca464e38d2d1b6581cf7dba497fbaab92973c0ef32518a34"
+      "proof_hash": "7100f3fd00c58bda0e4b91308a9586b16ea8cb5b9b3735bd5c38c569adeba50c"
     },
     {
-      "commit_id": 351,
-      "timestamp_utc": "2026-12-17T10:55:46.240578+00:00",
+      "commit_id": 357,
+      "timestamp_utc": "2026-12-18T10:29:49.614850+00:00",
       "operation": "PATH_TRANSITION",
       "leaf_spki": "43e8bbcf28b939fa9857d422119eb429dc0a7a39d89264c483a31c62f3a6125a",
       "profile": "android-legacy",
       "status": "NO_TRUSTED_PATH",
       "days_until_failure": 0,
-      "proof_hash": "f9826970a470410f79f5768cf8aa89f257abbdb6fee19440129313d11dc64793"
+      "proof_hash": "47803d19241e74dd20bce91db3b43886648d4081e05e48b5ac2881d384fdc8d4"
     },
     {
-      "commit_id": 352,
-      "timestamp_utc": "2026-12-17T10:55:46.240578+00:00",
+      "commit_id": 358,
+      "timestamp_utc": "2026-12-18T10:29:49.614850+00:00",
       "operation": "PATH_TRANSITION",
       "leaf_spki": "43e8bbcf28b939fa9857d422119eb429dc0a7a39d89264c483a31c62f3a6125a",
       "profile": "chromium-current",
       "status": "NO_TRUSTED_PATH",
       "days_until_failure": 0,
-      "proof_hash": "c0f810ebdde58598c36b00573fdaaa1d7037116c456f3904ed353f3523cb0142"
+      "proof_hash": "6f716dbd184ba62e7d147dac2d70be7534a7d16950335f5931098511b292789f"
     },
     {
-      "commit_id": 353,
-      "timestamp_utc": "2026-12-17T10:55:46.240578+00:00",
+      "commit_id": 359,
+      "timestamp_utc": "2026-12-18T10:29:49.614850+00:00",
       "operation": "PATH_TRANSITION",
       "leaf_spki": "129038fbcd5839217830aaefbbccddeeff99332211445566778899aabbccdde0",
       "profile": "mozilla-current",
       "status": "NO_TRUSTED_PATH",
       "days_until_failure": 0,
-      "proof_hash": "039862a2ec0322cb593d3a5c0cedf37145e3e5fd09b7cdfbb0683b30a0986d0d"
+      "proof_hash": "c923e46b8d12984d31cdb3f8c7a847c670a7a34597bfd5f994329ace8760d8e2"
     },
     {
-      "commit_id": 354,
-      "timestamp_utc": "2026-12-17T10:55:46.240578+00:00",
+      "commit_id": 360,
+      "timestamp_utc": "2026-12-18T10:29:49.614850+00:00",
       "operation": "PATH_TRANSITION",
       "leaf_spki": "129038fbcd5839217830aaefbbccddeeff99332211445566778899aabbccdde0",
       "profile": "chromium-current",
       "status": "NO_TRUSTED_PATH",
       "days_until_failure": 0,
-      "proof_hash": "9610f2004a1ca66438c5eeced9fc70a0a40c4d88cea35077854b2a4c35813cf9"
+      "proof_hash": "0e22d794e2abe0967f71850fe929e41525e00a2c8bbc01f6a4489d2523211e19"
     }
   ]
 }
