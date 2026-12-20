@@ -2,5 +2,5 @@
   "generator": "trust-chain-expiry-radar",
   "runtime": "python-3.11",
   "cryptography_version": "43.0.1",
-  "generated_at_utc": "2026-12-19T09:59:20.838568+00:00"
+  "generated_at_utc": "2026-12-20T10:04:31.936269+00:00"
 }

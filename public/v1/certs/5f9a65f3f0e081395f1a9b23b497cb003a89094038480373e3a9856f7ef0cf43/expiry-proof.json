@@ -3,10 +3,10 @@
   "subject_cn": "api.github.com",
   "profile": "chromium-current",
   "status": "NO_TRUSTED_PATH",
-  "earliest_failure": "2026-12-19T09:59:20.838568+00:00",
+  "earliest_failure": "2026-12-20T10:04:31.936269+00:00",
   "days_until_failure": 0,
   "cause": "missing_trust_anchor",
   "alternative_paths": 0,
   "witness_path": [],
-  "proof_hash": "385ebdec851b1e031e3d169c732dff62319638f426d4daeae1d5dfb2b45bca90"
+  "proof_hash": "1f52c5709617cc9ec5aaa519d16a1a5e74e39ddd1491d181ea9037fddabf2511"
 }
