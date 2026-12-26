@@ -1,7 +1,7 @@
 {
   "wire": "trust-chain-expiry-radar",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T11:28:47.227547+00:00",
+  "generated_at": "2026-12-26T10:56:08.361739+00:00",
   "source_cursor": "ccadb-nss-root-stores",
   "freshness_slo_seconds": 86400,
   "artifacts": [
