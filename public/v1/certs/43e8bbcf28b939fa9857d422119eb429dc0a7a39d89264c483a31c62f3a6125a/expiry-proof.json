@@ -3,10 +3,10 @@
   "subject_cn": "mesh.internal.node",
   "profile": "chromium-current",
   "status": "NO_TRUSTED_PATH",
-  "earliest_failure": "2026-12-30T11:48:52.667640+00:00",
+  "earliest_failure": "2026-12-31T12:14:10.355876+00:00",
   "days_until_failure": 0,
   "cause": "missing_trust_anchor",
   "alternative_paths": 0,
   "witness_path": [],
-  "proof_hash": "ca60460e739661b024e1783ed4121b0069a80092d238784dc31e1c03d54cda44"
+  "proof_hash": "2642622dedcee5e4ca2931fad4fec94482bcc663e6af41c8e72b0a9761da3005"
 }
